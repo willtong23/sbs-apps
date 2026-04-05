@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning Apps — Silvermine Bay School</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f0f4f8;
+      padding: 1.5rem 1rem;
+    }
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .header h1 {
+      font-size: 1.5rem;
+      color: #1a5276;
+    }
+    .header p {
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 0.25rem;
+    }
+    .app-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .app-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      transition: box-shadow 0.15s ease, transform 0.15s ease;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .app-card:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+      transform: translateY(-1px);
+    }
+    .app-card:active { transform: scale(0.99); }
+    .app-icon {
+      font-size: 1.8rem;
+      flex-shrink: 0;
+      width: 2.5rem;
+      text-align: center;
+    }
+    .app-info h2 {
+      font-size: 1rem;
+      color: #1a5276;
+    }
+    .app-info p {
+      font-size: 0.82rem;
+      color: #777;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.75rem;
+      color: #aaa;
+    }
+    .empty-msg {
+      text-align: center;
+      padding: 2rem;
+      color: #999;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Silvermine Bay School</h1>
+      <p>Learning Apps</p>
+    </div>
+
+    <!--
+      手動維護 app 清單。新增 app 後在下面加一個 app-card。
+      Manually maintained list. Add a new app-card block when you deploy a new app.
+    -->
+    <div class="app-list" id="app-list">
+
+      <a class="app-card" href="/apps/example-vocab-match/">
+        <div class="app-icon">📚</div>
+        <div class="app-info">
+          <h2>Vocabulary Match</h2>
+          <p>Match words to their definitions — Y4-6 English</p>
+        </div>
+      </a>
+
+      <!-- 新增範例 / Add new apps here:
+      <a class="app-card" href="/apps/your-app-name/">
+        <div class="app-icon">🎯</div>
+        <div class="app-info">
+          <h2>App Title</h2>
+          <p>Short description of what the app does</p>
+        </div>
+      </a>
+      -->
+
+    </div>
+
+    <div class="footer">
+      Silvermine Bay School &middot; Mui Wo, Lantau Island
+    </div>
+  </div>
+</body>
+</html>
